@@ -1,0 +1,26 @@
+{
+  "name": "supply-chain-security-lab",
+  "version": "1.0.0",
+  "description": "Educational supply chain attack research environment for defensive security training",
+  "main": "index.js",
+  "scripts": {
+    "start-registry": "node registry_simulator/start.js",
+    "run-vulnerable": "node vulnerable_pipeline/build.js",
+    "run-detection": "node detection_tools/scan.js",
+    "demo": "node demo.js"
+  },
+  "keywords": [
+    "security",
+    "supply-chain",
+    "dependency-confusion",
+    "typosquatting",
+    "educational"
+  ],
+  "author": "Security Research Lab",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "semver": "^7.5.4",
+    "chalk": "^4.1.2"
+  }
+}
